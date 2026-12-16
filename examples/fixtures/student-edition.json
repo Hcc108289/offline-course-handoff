@@ -1,0 +1,27 @@
+{
+  "schema": "prometheus.course-input.v1",
+  "roster": [
+    {
+      "id": "00042",
+      "name": "虚构 A 席"
+    },
+    {
+      "id": "00007",
+      "name": "虚构 B 席"
+    },
+    {
+      "id": "00109",
+      "name": ""
+    }
+  ],
+  "lessons": [
+    {
+      "id": "guide",
+      "title": "回声实验室 · 导学"
+    },
+    {
+      "id": "exercise",
+      "title": "回声实验室 · 练习"
+    }
+  ]
+}
