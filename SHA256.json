@@ -1,0 +1,21 @@
+{
+  ".gitattributes": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+  ".gitignore": "11c86b993e92ed31ee2e69d1fed7509d7af582f17b1f831ca61408f0b998032f",
+  "COMMANDS.md": "6bfc0ccc2ddd14091696da1b8eca88db66ef40659f1254ed8c556dfa60ad6b35",
+  "COMPARISON.md": "13cec1596844c5719ab153838e117489abf439ab1e43f61fa43fd109e37cf5dd",
+  "LICENSE": "d52cf027ae8a187942a6bf666797b3d8e1dcc88010fd1ac1cf6ab17ba703553f",
+  "QUICKSTART.zh-CN.md": "0a492e588e5c3f5a87e95031723c1a064cb608c987dd4703ddf558f9f3ec7b7e",
+  "README.md": "2a2effdcd095df1461d5d38f4b3b1cb21334d3c53de769c80cf36eb606964d13",
+  "RELEASE_NOTES.md": "f4998a6617ade872ca86dd5a34972bbefa6269d65d9831c8620bed8743e22812",
+  "START-HERE.zh-CN.md": "ae7b4266ccb547913811519661b6c542d2b5e7e9e724888350d6279f400929a2",
+  "examples/demo.py": "d628223acaa76771d114c2d25d785536186c8a5e8c40e33b7070aafbdb43e767",
+  "examples/fixtures/README.md": "7d46b431eb53986ff57ca54c12f5fe7f56fd801b41752463399e6fd74b8f9aa0",
+  "examples/fixtures/planning.json": "99072c42dd9d51cebef0dda95ddb1bfbfa6fd9e85bc99c41e8bbf83951f16355",
+  "examples/fixtures/student-edition.json": "ae619a1fd28e9f2d5cf533dc1a63c3bfe14864bd912dd54f797f54b54001ba9e",
+  "prometheus_course/__init__.py": "b636712a2024350c82125b310df23dba007b423050793eca3304dd951aaf2084",
+  "prometheus_course/__main__.py": "6d9d7bb95609481671dfc26c83627df33c3324ff3400fa5b89a3ad02330fabc4",
+  "prometheus_course/core.py": "39f48bd77fde83d834df0d3fe328b800562135a6505cb1ded8614c7953efc5dc",
+  "tests/test_portable.py": "bc1db14ff8a60f2c0ee22fc75b3adcd49c46c8c0f4b2d1e6d6d3807b4b80ca40",
+  "tests/test_workflow.py": "bbde8aa3e3f091e03e94d3aaaa5635b7f6ca58e925a4ebe124b10b00b7ac351f",
+  "tools/portable.py": "80c1e78e8bc93b141fc889ca68074a4e8dfe2569d5c334e1d5d6162915caccd9"
+}

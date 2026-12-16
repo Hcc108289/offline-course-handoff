@@ -1,0 +1,8 @@
+# What the tests show
+This release uses a fixed local course-package graph. A named worker means a local scheduling slot, not an AI model, service or process on another computer. The output is a structured course manifest, not a course itself.
+
+An independent configured SQLite fixed-DAG comparator processed the same synthetic data and event trace. Both the one-slot and two-slot versions used eight work units (accepted claims including one lost lease), kept the unchanged roster after the revision, exported the same bytes, and recorded zero duplicate effects. Export intent is a separate approved effect, not a work unit. The comparator also exposes a difference: this tool abandons a cancelled export in the current revision; it will not silently reapprove that version. Neither user effort nor actual elapsed-time superiority was demonstrated.
+
+A simulator compared static and critical-path priorities under matched budgets. The preferred order changed across fixtures. Those are simulated time ticks, not actual scheduling time, model usage, or costs. This release retains the understandable fixed graph rather than assuming an adaptive strategy wins.
+
+Unknown means do not retry. The lab writes a supported fixed local path only after approval, and uses its exact bytes to reconcile. Missing or conflicting bytes do not authorize writing. The test deliberately interrupts this local action before/after I/O; no remote action is performed, no external transaction guarantees are implied, and no real failures, live agents, provider spending, or true power loss were measured. The recorded read/verify can protect against accidental mismatch, not attest against a hostile operator.

@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/dist/
+/PROMETHEUS_DEMO/
+*.pyz
+*.sqlite
+*.sqlite-*
